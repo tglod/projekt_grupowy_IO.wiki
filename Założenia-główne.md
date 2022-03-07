@@ -1,9 +1,9 @@
 * Co: Gra na komputery osobiste;
-System: Windows 10;
-Język programowania: C++, (opcjonalnie) hlsl;
-IDE: Visual Studio;
-API: DirectX 12;
-Gatunek: Przygodowy, point and click;
+* System: Windows 10;
+* Język programowania: C++, (opcjonalnie) hlsl;
+* IDE: Visual Studio;
+* API: DirectX 12;
+* Gatunek: Przygodowy, point and click;
 
 ***
 
