@@ -1,4 +1,4 @@
-Co: Gra na komputery osobiste;
+* Co: Gra na komputery osobiste;
 System: Windows 10;
 Język programowania: C++, (opcjonalnie) hlsl;
 IDE: Visual Studio;
